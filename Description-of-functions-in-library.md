@@ -1,5 +1,3 @@
-# Description of functions in library #
-
 Discuss how this explains how all the functions work
 
 Contents:
