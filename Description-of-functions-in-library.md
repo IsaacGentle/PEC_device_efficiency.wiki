@@ -7,6 +7,8 @@ This page is ordered the same as the folder structure of the library folder.
 - modelPV
 
 # Input
+1) [loadLightData](#loadlightdata)
+2) [checkInput](#checkinput)
 
 ## loadLightData ##
 ```
