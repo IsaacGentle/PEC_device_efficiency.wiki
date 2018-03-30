@@ -6,7 +6,7 @@ This page is ordered the same as the folder structure of the library folder.
 - modelPEC
 - modelPV
 
-# (#Input)
+# Input
 
 ## loadLightData ##
 ```
