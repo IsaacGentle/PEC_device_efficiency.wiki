@@ -36,6 +36,12 @@ Arguments | Options | Description
 'Method'| 'linear','nearest','next','previous','pchip','cubic','v5cubic','makima','spline' | (default = 'linear')
 'P_solar'| Value |  if P_solar is not specified then it is calculated by integrating the input spectrum
 
+## checkInput ##
+
+to be completed
+
+
+# modelPEC #
 
 ## calcLight ##
 ```
