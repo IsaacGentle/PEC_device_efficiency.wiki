@@ -1,11 +1,12 @@
-Discuss how this explains how all the functions work
+On this page each function is described and the inputs and outputs are specified.
 
-Contents:
+This page is ordered the same as the folder structure of the library folder.
 
-1. loadLightData
-2. calcLight
-3. modelPEC
+- [Input](Input)
+- modelPEC
+- modelPV
 
+# [Input](#Input)
 
 ## loadLightData ##
 ```
