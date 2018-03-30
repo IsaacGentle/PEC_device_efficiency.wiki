@@ -4,7 +4,7 @@ You have two options:
 
 1) Run as MATLAB script:
 
-Clone or [download](https://github.com/IsaacGentle/PEC_device_efficiency/archive/master.zip) a copy of the git folder here and run the code direct in MATLAB. Run the following command to get the GUI to load.
+[Clone](https://help.github.com/articles/cloning-a-repository/) or [download](https://github.com/IsaacGentle/PEC_device_efficiency/archive/master.zip) a copy of the git folder here and run the code direct in MATLAB. Run the following command to get the GUI to load.
 
 ```
 GUI_init()
