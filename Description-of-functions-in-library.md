@@ -3,7 +3,7 @@ On this page each function is described and the inputs and outputs are specified
 This page is ordered the same as the folder structure of the library folder.
 
 - [Input](#Input)
-- modelPEC
+- [modelPEC](#modelPEC)
 - modelPV
 
 # Input
