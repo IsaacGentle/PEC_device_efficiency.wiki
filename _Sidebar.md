@@ -1,0 +1,5 @@
+- [GUI instructions](GUI-instructions)
+- [Theory](Theory)
+- [Outline of code structure](Outline)
+- [Function descriptions](Description-of-functions-in-library)
+- [Input variables](Input-variables)
