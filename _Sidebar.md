@@ -1,3 +1,5 @@
+- [Home](Home)
+
 ### Start here:
 - [Installation instructions](Installation)
 - [GUI instructions](GUI-instructions)
