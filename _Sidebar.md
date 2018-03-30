@@ -1,4 +1,5 @@
-### GUI and theory:
+### Start here:
+- [Installation instructions](Installation)
 - [GUI instructions](GUI-instructions)
 - [Theory](Theory)
 
