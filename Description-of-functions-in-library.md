@@ -67,10 +67,3 @@ photoabsorber |
 ```
 [STH,J,V,exitflag] = modelPEC(light,photoabsorber,electrolysis,varargin)
 ```
-
-# Other #
-
-First Header | Second Header | s
--- | -- | --
-Content from cell 1 | Content from cell 2 | s
-Content in the first column | Content in the second column blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah |
